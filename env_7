@@ -1,0 +1,29 @@
+FM_CONFIGS='[
+{
+"label": "NYC",
+"baseUrl": "https://nyc.peerxc.com",
+"database": ["PXC","XPXC"],
+"layout": ["OFFICE Cases Master"],
+"user": "RomTheGreat",
+"password": "PXCPXC12345!"
+},
+{
+"label": "LAS42",
+"baseUrl": "https://las42.peerxc.com",
+"database": ["PXC"],
+"layout": ["OFFICE Cases Master"],
+"user": "RomTheGreat",
+"password": "PXCPXC12345!"
+},
+{
+"label": "NEWATL",
+"baseUrl": "https://atlnew.peerxc.com",
+"database": ["PPXC"],
+"layout": ["OFFICE Cases Master"],
+"user": "RomTheGreat",
+"password": "PXCPXC12345!"
+}
+
+
+
+]'
